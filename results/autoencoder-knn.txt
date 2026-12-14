@@ -1,0 +1,31 @@
+======Importing data======
+{'ok_front': 0, 'def_front': 1}
+Training Images: {'ok_front': 2875, 'def_front': 3758}
+Total Training Images: 6633
+x shape: (6633, 10000)
+y shape: (6633,)
+======Configuring GPU ======
+Num GPUs Available:  1
+GPU memory growth enabled
+======3-fold training======
+Fold 1
+Max value in X_train: 0.9960784316062927
+Min value in X_train: 0.0
+Data appears to be normalized between 0 and 1.
+Fold1 Accuracy: 0.9769335142469471
+
+Fold 2
+Max value in X_train: 0.9921568632125854
+Min value in X_train: 0.0
+Data appears to be normalized between 0 and 1.
+Fold2 Accuracy: 0.9769335142469471
+
+Fold 3
+Max value in X_train: 0.9960784316062927
+Min value in X_train: 0.0
+Data appears to be normalized between 0 and 1.
+Fold3 Accuracy: 0.9751243781094527
+
+Accuracies for Each Fold: [0.9769335142469471, 0.9769335142469471, 0.9751243781094527]
+Average Accuracy: 0.9763304688677823
+======Visualization======

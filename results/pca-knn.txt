@@ -1,0 +1,20 @@
+{'ok_front': 0, 'def_front': 1}
+Training Images: {'ok_front': 2875, 'def_front': 3758}
+Total Training Images: 6633
+==========
+fold 1
+Raw Data Accuracy: 0.9697
+PCA Accuracy: 0.9765
+
+fold 2
+Raw Data Accuracy: 0.9751
+PCA Accuracy: 0.9778
+
+fold 3
+Raw Data Accuracy: 0.9656
+PCA Accuracy: 0.9733
+
+Raw Data Accuracies: [0.9696969696969697, 0.9751243781094527, 0.9656264133876075]
+PCA Accuracies: [0.9764812302125735, 0.9778380823156942, 0.9733152419719584]
+Raw Data Average Accuracy: 0.9701
+PCA Average Accuracy: 0.9759
